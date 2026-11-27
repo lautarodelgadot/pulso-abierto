@@ -1,0 +1,48 @@
+EVIDENCIA DE PERSISTENCIA - ACTIVIDAD 3
+
+Clave observada en localStorage: pulso-abierto-favoritos
+
+1. Persistencia de un favorito válido
+
+Después de marcar Bitcoin:
+{"state":{"favoriteIds":["bitcoin"]},"version":0}
+
+Después de recargar el detalle:
+{"state":{"favoriteIds":["bitcoin"]},"version":0}
+
+Resultado visible: el detalle de Bitcoin continuó mostrando el estado favorito después de la recarga.
+
+2. Persistencia al desmarcar
+
+Después de desmarcar Bitcoin y recargar:
+{"state":{"favoriteIds":[]},"version":0}
+
+Resultado visible: ninguna tarjeta ni el detalle permanecieron marcados.
+
+3. Alcance de la persistencia
+
+La persistencia contiene únicamente favoriteIds dentro de state. No contiene operation, loading, errorMessage, precios ni criterios de búsqueda.
+
+4. Diagnóstico con identificador inválido
+
+Estado introducido manualmente:
+{"state":{"favoriteIds":["doge"]},"version":0}
+
+Antes de la corrección:
+Resultados de la consulta — 3 visibles · 3 disponibles · 1 favorito
+Ninguna tarjeta correspondiente a una criptomoneda admitida aparecía marcada.
+
+Después de la corrección:
+Resultados de la consulta — 3 visibles · 3 disponibles · 0 favoritos
+El identificador doge fue descartado durante la rehidratación.
+
+5. Verificación posterior a la corrección
+
+Después de marcar Bitcoin:
+{"state":{"favoriteIds":["bitcoin"]},"version":0}
+
+Después de recargar detalle:
+{"state":{"favoriteIds":["bitcoin"]},"version":0}
+
+Después de desmarcar y recargar:
+{"state":{"favoriteIds":[]},"version":0}
