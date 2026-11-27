@@ -62,7 +62,7 @@ El proyecto no utiliza variables de entorno. La API de CoinGecko se consume púb
 ## Aplicación publicada
 
 - Repositorio: https://github.com/lautarodelgadot/pulso-abierto
-- URL pública en Vercel: pendiente de despliegue
+- URL pública en Vercel: https://pulso-abierto-react-tan.vercel.app
 
 ## Mejora de mantenibilidad realizada
 
@@ -72,10 +72,9 @@ El proyecto no utiliza variables de entorno. La API de CoinGecko se consume púb
 
 ## Verificación final
 
-Verificación local previa al despliegue:
-
 - `npm test`: 4 archivos y 9 pruebas correctas.
 - `npm run build`: compilación generada correctamente.
 - `npm run preview`: comprobado en Chrome; consulta, navegación, favoritos, formulario, rutas directas y comportamiento responsive sin errores bloqueantes de consola.
-- Despliegue en Vercel: pendiente.
+- Despliegue en Vercel: realizado correctamente en https://pulso-abierto-react-tan.vercel.app.
+- Verificación pública: la aplicación cargó, la consulta real a CoinGecko funcionó, la navegación al detalle y la recarga directa de `/criptomonedas/bitcoin` funcionaron, los favoritos se conservaron y el comportamiento responsivo se mantuvo.
 - Fecha de verificación: 27/11/2026.
